@@ -335,6 +335,6 @@ done
 
 if [[ -d "${DIST_DIR}" ]]; then
   log "Artifacts in dist/:"
-  ( cd "${DIST_DIR}" && ls -1sh sideband sideband.apk Sideband-*.AppImage 2>/dev/null ) | sed 's/^/  /'
+  ( cd "${DIST_DIR}" && ls -1sh sideband sideband.apk Sideband-*.AppImage 2>/dev/null || true ) | sed 's/^/  /'
 fi
 log "Done."
